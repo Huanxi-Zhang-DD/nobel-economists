@@ -1,6 +1,6 @@
 {
-  "checkedOn": "2026-12-31",
-  "source": "https://api.nobelprize.org/2.1/laureates?nobelPrizeCategory=eco&nobelPrizeYear=1969&yearTo=2026&limit=200",
+  "checkedOn": "2027-01-01",
+  "source": "https://api.nobelprize.org/2.1/laureates?nobelPrizeCategory=eco&nobelPrizeYear=1969&yearTo=2027&limit=200",
   "latestYear": 2026,
   "added": []
 }
